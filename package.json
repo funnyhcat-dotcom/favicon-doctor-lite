@@ -1,0 +1,21 @@
+{
+  "name": "favicon-doctor-lite",
+  "version": "0.1.0",
+  "description": "Audit favicon and app icon tags in HTML before launching a site.",
+  "type": "module",
+  "bin": {
+    "favicon-doctor-lite": "bin/favicon-doctor-lite.js",
+    "favicon-doctor": "bin/favicon-doctor-lite.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/favicon-doctor-lite.js --help && node bin/favicon-doctor-lite.js examples/good/index.html && node bin/favicon-doctor-lite.js examples/bad/index.html --format json > /tmp/favicon-doctor-lite.json && node -e \"JSON.parse(require('fs').readFileSync('/tmp/favicon-doctor-lite.json','utf8'))\""
+  },
+  "keywords": ["favicon", "icons", "pwa", "html", "website", "audit", "cli", "developer-tools"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/favicon-doctor-lite.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/favicon-doctor-lite/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/favicon-doctor-lite#readme"
+}
